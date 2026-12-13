@@ -1,0 +1,6 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VaultMeter</title><link rel="stylesheet" href="shared/style.css"></head>
+<body><main><h1>VaultMeter</h1><p class="sub">Check how long a password would survive an attack, and generate a strong one. Nothing leaves your browser.</p>
+<div class="card"><label for="pw">Password to test</label><input id="pw" type="text" autocomplete="off" spellcheck="false" value="Summer2024!"><div id="res" class="grid" aria-live="polite"></div></div><div class="card"><label for="len">Generator length: <span id="lv">16</span></label><input id="len" type="range" min="8" max="64" value="16"><label><input id="sym" type="checkbox" checked style="width:auto"> Include symbols</label><p><button id="gen">Generate password</button></p><p id="gout" class="big" style="word-break:break-all"></p></div>
+</main><script src="shared/ui.js"></script><script src="core.js"></script><script src="app.js"></script></body></html>
